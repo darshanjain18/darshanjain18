@@ -35,7 +35,7 @@ I love solving real-world problems through projects and continuously learning ne
 ![OPENCV](https://img.shields.io/badge/OPENCV-27338e?style=for-the-badge&logo=opencv&logoColor=white)
 ![POWER BI](https://img.shields.io/badge/POWER%20BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black)
 ![TABLEAU](https://img.shields.io/badge/TABLEAU-E97627?style=for-the-badge&logo=tableau&logoColor=white)
-## ![CANVA](https://img.shields.io/badge/CANVA-%2300C4CC.svg?style=for-the-badge&logo=Canva&logoColor=white)
+![CANVA](https://img.shields.io/badge/CANVA-%2300C4CC.svg?style=for-the-badge&logo=Canva&logoColor=white)
 
 
 ## 🌐 Connect with Me

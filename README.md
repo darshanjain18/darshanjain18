@@ -48,4 +48,4 @@ I love solving real-world problems through projects and continuously learning ne
 
 ## 📄 Resume
 
-[View Resume](https://drive.google.com/file/d/1FBFa_ggBn5Pq7i8opz-M9uI6X9161ot9/view?usp=sharing)
+[View Resume](https://drive.google.com/file/d/1LXFlnmrgbbIMEAC329QFBcFuT9_e48VO/view?usp=sharing)
